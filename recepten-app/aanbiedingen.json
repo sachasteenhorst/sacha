@@ -1,80 +1,104 @@
 {
- "bijgewerkt": "2026-11-30T15:25:26Z",
+ "bijgewerkt": "2026-12-04T05:15:05Z",
  "winkels": {
   "Jumbo": {
    "status": "ok",
    "geldig": "wo 4 nov t/m di 5 jan",
    "bron": "https://www.jumbo.com/aanbiedingen/nu",
-   "aantal": 43,
+   "aantal": 48,
    "items": [
     {
      "k": "kaas",
-     "titel": "Alle Jumbo Goudse kaas 48+ stukken",
+     "titel": "Alle Wapenaer 48+ kaas stukken",
      "actie": "1+1 gratis",
      "prijs": null,
      "perKg": null,
      "eenheid": ""
     },
     {
-     "k": "blauwe-bessen",
-     "titel": "Blauwe bessen",
-     "actie": "voor 1,99",
-     "prijs": 1.99,
+     "k": "gehakt",
+     "titel": "Gehakt",
+     "actie": "1+1 gratis",
+     "prijs": null,
      "perKg": null,
      "eenheid": ""
     },
     {
-     "k": "appel",
-     "titel": "Kanzi appels",
-     "actie": "voor 2,99",
-     "prijs": 2.99,
-     "perKg": null,
-     "eenheid": ""
-    },
-    {
-     "k": "appel",
-     "titel": "Pink Lady appels",
-     "actie": "voor 1,29",
-     "prijs": 1.29,
-     "perKg": null,
-     "eenheid": ""
-    },
-    {
-     "k": "rode-biet",
-     "titel": "Jumbo biologische gekookte bietjes",
+     "k": "peer",
+     "titel": "Conference peren",
      "actie": "voor 2,49",
      "prijs": 2.49,
      "perKg": null,
      "eenheid": ""
     },
     {
-     "k": "aardappel",
-     "titel": "Jumbo vastkokende aardappelen",
-     "actie": "voor 0,99",
-     "prijs": 0.99,
+     "k": "appel",
+     "titel": "Elstar appels",
+     "actie": "voor 1,99",
+     "prijs": 1.99,
      "perKg": null,
      "eenheid": ""
     },
     {
-     "k": "wortel",
-     "titel": "Wortelen",
-     "actie": "voor 2,69",
-     "prijs": 2.69,
+     "k": "sperziebonen",
+     "titel": "Sperziebonen",
+     "actie": "voor 2,19",
+     "prijs": 2.19,
      "perKg": null,
      "eenheid": ""
     },
     {
-     "k": "zalm",
-     "titel": "Zalmfilet",
-     "actie": "voor 4,99",
-     "prijs": 4.99,
+     "k": "avocado",
+     "titel": "Avocado",
+     "actie": "25% korting",
+     "prijs": null,
      "perKg": null,
      "eenheid": ""
     },
     {
-     "k": "gehakt",
-     "titel": "Gemengd gehakt",
-     "actie": "2+1 gratis",
+     "k": "mango",
+     "titel": "Mango",
+     "actie": "Alleen online",
+     "prijs": null,
+     "perKg": null,
+     "eenheid": ""
+    },
+    {
+     "k": "broccoli",
+     "titel": "Broccoli",
+     "actie": "voor 2,49",
+     "prijs": 2.49,
+     "perKg": null,
+     "eenheid": ""
+    },
+    {
+     "k": "tomaat",
+     "titel": "Biologische trostomaten",
+     "actie": "1+1 gratis",
+     "prijs": null,
+     "perKg": null,
+     "eenheid": ""
+    },
+    {
+     "k": "pompoen",
+     "titel": "Pompoen, zoete aardappelen, spruitjes of seizoensgroenten herfst",
+     "actie": "voor 1,89",
+     "prijs": 1.89,
+     "perKg": null,
+     "eenheid": ""
+    },
+    {
+     "k": "zoete-aardappel",
+     "titel": "Pompoen, zoete aardappelen, spruitjes of seizoensgroenten herfst",
+     "actie": "voor 1,89",
+     "prijs": 1.89,
+     "perKg": null,
+     "eenheid": ""
+    },
+    {
+     "k": "champignons",
+     "titel": "Shiitake 125 gram of kastanje champignons 400 gram",
+     "actie": "Verse maaltijden en gemak",
      "prijs": null,
      "perKg": null,
      "eenheid": ""
@@ -90,9 +114,9 @@
   },
   "Aldi": {
    "status": "ok",
-   "geldig": "t/m do 3 dec",
+   "geldig": "t/m zo 6 dec",
    "bron": "https://www.aldi.nl/aanbiedingen.html",
-   "aantal": 134,
+   "aantal": 151,
    "items": [
     {
      "k": "zoete-aardappel",
@@ -202,79 +226,79 @@
   },
   "DekaMarkt": {
    "status": "ok",
-   "geldig": "t/m di 1 dec",
+   "geldig": "t/m ma 7 dec",
    "bron": "https://www.dekamarkt.nl/aanbiedingen",
-   "aantal": 81,
+   "aantal": 123,
    "items": [
     {
-     "k": "appel",
-     "titel": "Pink Lady Appels",
-     "actie": "€ 2,49 (was € 3,39)",
+     "k": "broccoli",
+     "titel": "Broccoli",
+     "actie": "€ 0,99 (was € 1,25)",
+     "prijs": 0.99,
+     "perKg": null,
+     "eenheid": ""
+    },
+    {
+     "k": "avocado",
+     "titel": "Eetrijpe Avocado",
+     "actie": "€ 2,49 (was € 2,99)",
      "prijs": 2.49,
      "perKg": null,
      "eenheid": ""
     },
     {
-     "k": "peer",
-     "titel": "Galia Meloen, Mango Eetrijp of Conference Peren",
-     "actie": "€ 3,98 (was € 5,97)",
-     "prijs": 3.98,
-     "perKg": null,
-     "eenheid": "bijv. 3 bakken conference peren"
-    },
-    {
-     "k": "mango",
-     "titel": "Galia Meloen, Mango Eetrijp of Conference Peren",
-     "actie": "€ 3,98 (was € 5,97)",
-     "prijs": 3.98,
-     "perKg": null,
-     "eenheid": "bijv. 3 bakken conference peren"
-    },
-    {
-     "k": "aardappel",
-     "titel": "Hollandse Aardappelen",
-     "actie": "€ 2,99 (was € 3,79)",
-     "prijs": 2.99,
-     "perKg": null,
-     "eenheid": ""
-    },
-    {
-     "k": "brood",
-     "titel": "Hollander of Tarpan Brood",
-     "actie": "€ 1,89 (was € 2,29)",
-     "prijs": 1.89,
-     "perKg": null,
-     "eenheid": ""
-    },
-    {
-     "k": "kaas",
-     "titel": "Egmonder 50+ Kaas",
-     "actie": "€ 4,99 (was € 6,79)",
-     "prijs": 4.99,
-     "perKg": null,
-     "eenheid": ""
-    },
-    {
-     "k": "yoghurt",
-     "titel": "Almhof Yoghurt",
-     "actie": "€ 1,79 (was € 1,99)",
-     "prijs": 1.79,
-     "perKg": null,
-     "eenheid": ""
-    },
-    {
-     "k": "yoghurt",
-     "titel": "Melkunie Yoghurt",
-     "actie": "€ 0,79 (was € 1,65)",
-     "prijs": 0.79,
-     "perKg": null,
-     "eenheid": ""
-    },
-    {
-     "k": "kaas",
-     "titel": "Uniekaas Gesneden 48+ Kaas",
+     "k": "appel",
+     "titel": "Rode Pruimen of Elstar Appelen",
      "actie": "€ 1,99 (was € 2,49)",
      "prijs": 1.99,
+     "perKg": null,
+     "eenheid": ""
+    },
+    {
+     "k": "champignons",
+     "titel": "Gesneden Champignons",
+     "actie": "€ 0,99 (was € 1,35)",
+     "prijs": 0.99,
+     "perKg": null,
+     "eenheid": ""
+    },
+    {
+     "k": "pindakaas",
+     "titel": "Whole Earth Pindakaas, Duo Penotti, Melvitta of Wouters Honing",
+     "actie": "€ 3,49 (was € 6,98)",
+     "prijs": 3.49,
+     "perKg": null,
+     "eenheid": "bijv. 2 potten à 320 gram whole earth pi"
+    },
+    {
+     "k": "kaas",
+     "titel": "Gouda's Glorie",
+     "actie": "€ 1,99 (was € 3,98)",
+     "prijs": 1.99,
+     "perKg": null,
+     "eenheid": ""
+    },
+    {
+     "k": "kaas",
+     "titel": "Beemster 48+ Kaas",
+     "actie": "€ 5,99 (was € 7,69)",
+     "prijs": 5.99,
+     "perKg": null,
+     "eenheid": ""
+    },
+    {
+     "k": "kaas",
+     "titel": "Milner Gesneden 30 of 35+ Kaas",
+     "actie": "€ 1,99 (was € 2,89)",
+     "prijs": 1.99,
+     "perKg": null,
+     "eenheid": ""
+    },
+    {
+     "k": "witvis",
+     "titel": "Queens Pangalicious, Pangafilet of Koolvisfilet",
+     "actie": "€ 2,49 (was € 3,39)",
+     "prijs": 2.49,
      "perKg": null,
      "eenheid": ""
     }
@@ -283,9 +307,17 @@
   "Vomar": {
    "status": "ok",
    "geldig": "week 49",
-   "bron": "https://view.publitas.com/folder-deze-week/online-weekfolder-week-49/",
-   "aantal": 744,
+   "bron": "https://view.publitas.com/folder-deze-week/online-weekendfolder-week-49-_v7jyj48vl9b/",
+   "aantal": 748,
    "items": [
+    {
+     "k": "kaas",
+     "titel": "Prijsvoorbeeld: Noordwoudse Kaas Oud",
+     "actie": "in de weekfolder",
+     "prijs": null,
+     "perKg": null,
+     "eenheid": ""
+    },
     {
      "k": "wraps",
      "titel": "Santa Maria Wraps",
@@ -337,14 +369,6 @@
     {
      "k": "champignons",
      "titel": "VOMAR Gesneden Kastanje Champignons",
-     "actie": "in de weekfolder",
-     "prijs": null,
-     "perKg": null,
-     "eenheid": ""
-    },
-    {
-     "k": "kaas",
-     "titel": "Prijsvoorbeeld: Noordwoudse Kaas Oud",
      "actie": "in de weekfolder",
      "prijs": null,
      "perKg": null,
