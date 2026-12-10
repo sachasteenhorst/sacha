@@ -1,8 +1,8 @@
 {
- "bijgewerkt": "2026-12-07T15:18:40Z",
+ "bijgewerkt": "2026-12-10T19:43:47Z",
  "winkels": {
   "Jumbo": {
-   "status": "ok",
+   "status": "vorige",
    "geldig": "wo 4 nov t/m di 5 jan",
    "bron": "https://www.jumbo.com/aanbiedingen/nu",
    "aantal": 48,
@@ -103,7 +103,8 @@
      "perKg": null,
      "eenheid": ""
     }
-   ]
+   ],
+   "melding": "Verversen lukte niet. Dit zijn de acties van de vorige keer."
   },
   "Dirk": {
    "status": "ok",
@@ -123,7 +124,7 @@
      "titel": "Gemarineerde zalmfilets",
      "actie": "€ 5,79 (OP=OP)",
      "prijs": 5.79,
-     "perKg": null,
+     "perKg": 23.16,
      "eenheid": "2 stuks, 250 g"
     },
     {
@@ -186,79 +187,79 @@
   },
   "DekaMarkt": {
    "status": "ok",
-   "geldig": "t/m di 8 dec",
+   "geldig": "t/m ma 14 dec",
    "bron": "https://www.dekamarkt.nl/aanbiedingen",
-   "aantal": 111,
+   "aantal": 126,
    "items": [
     {
-     "k": "broccoli",
-     "titel": "Broccoli",
-     "actie": "€ 0,99 (was € 1,25)",
-     "prijs": 0.99,
-     "perKg": null,
-     "eenheid": ""
-    },
-    {
-     "k": "avocado",
-     "titel": "Eetrijpe Avocado",
-     "actie": "€ 2,49 (was € 2,99)",
-     "prijs": 2.49,
-     "perKg": null,
-     "eenheid": ""
-    },
-    {
      "k": "appel",
-     "titel": "Rode Pruimen of Elstar Appelen",
-     "actie": "€ 1,99 (was € 2,49)",
-     "prijs": 1.99,
-     "perKg": null,
-     "eenheid": ""
-    },
-    {
-     "k": "champignons",
-     "titel": "Gesneden Champignons",
-     "actie": "€ 0,99 (was € 1,35)",
-     "prijs": 0.99,
-     "perKg": null,
-     "eenheid": ""
-    },
-    {
-     "k": "pindakaas",
-     "titel": "Whole Earth Pindakaas, Duo Penotti, Melvitta of Wouters Honing",
-     "actie": "€ 3,49 (was € 6,98)",
-     "prijs": 3.49,
-     "perKg": null,
-     "eenheid": "bijv. 2 potten à 320 gram whole earth pi"
-    },
-    {
-     "k": "kaas",
-     "titel": "Gouda's Glorie",
-     "actie": "€ 1,99 (was € 3,98)",
-     "prijs": 1.99,
-     "perKg": null,
-     "eenheid": ""
-    },
-    {
-     "k": "kaas",
-     "titel": "Beemster 48+ Kaas",
-     "actie": "€ 5,99 (was € 7,69)",
-     "prijs": 5.99,
-     "perKg": null,
-     "eenheid": ""
-    },
-    {
-     "k": "kaas",
-     "titel": "Milner Gesneden 30 of 35+ Kaas",
-     "actie": "€ 1,99 (was € 2,89)",
-     "prijs": 1.99,
-     "perKg": null,
-     "eenheid": ""
-    },
-    {
-     "k": "witvis",
-     "titel": "Queens Pangalicious, Pangafilet of Koolvisfilet",
-     "actie": "€ 2,49 (was € 3,39)",
+     "titel": "Biologische Elstar Appelen of Confrence Peren",
+     "actie": "€ 2,49 (was € 2,79)",
      "prijs": 2.49,
+     "perKg": null,
+     "eenheid": ""
+    },
+    {
+     "k": "peer",
+     "titel": "Biologische Elstar Appelen of Confrence Peren",
+     "actie": "€ 2,49 (was € 2,79)",
+     "prijs": 2.49,
+     "perKg": null,
+     "eenheid": ""
+    },
+    {
+     "k": "aardappel",
+     "titel": "Hollandse Aardappelen",
+     "actie": "€ 2,69 (was € 3,89)",
+     "prijs": 2.69,
+     "perKg": null,
+     "eenheid": ""
+    },
+    {
+     "k": "kipfilet",
+     "titel": "Scharrel Kipfilet",
+     "actie": "€ 4,99 (was € 5,36)",
+     "prijs": 4.99,
+     "perKg": null,
+     "eenheid": ""
+    },
+    {
+     "k": "kipfilet",
+     "titel": "Kipfilet",
+     "actie": "€ 1,99 (was € 2,05)",
+     "prijs": 1.99,
+     "perKg": null,
+     "eenheid": ""
+    },
+    {
+     "k": "pasta",
+     "titel": "Daily Chef Verse Pasta",
+     "actie": "€ 2,45",
+     "prijs": 2.45,
+     "perKg": null,
+     "eenheid": "bijv. 2 pakken à 250 gram tortellini ric"
+    },
+    {
+     "k": "brood",
+     "titel": "Hollander of Tarpan Brood",
+     "actie": "€ 1,79 (was € 2,29)",
+     "prijs": 1.79,
+     "perKg": null,
+     "eenheid": ""
+    },
+    {
+     "k": "kaas",
+     "titel": "Beemster Gesneden 48+ Kaas",
+     "actie": "€ 2,79 (was € 5,58)",
+     "prijs": 2.79,
+     "perKg": null,
+     "eenheid": "bijv. 2 pakken à 150 gram jong"
+    },
+    {
+     "k": "kaas",
+     "titel": "Noord-hollandse 48+ Kaas",
+     "actie": "€ 4,99 (was € 7,79)",
+     "prijs": 4.99,
      "perKg": null,
      "eenheid": ""
     }
@@ -267,9 +268,25 @@
   "Vomar": {
    "status": "ok",
    "geldig": "week 50",
-   "bron": "https://view.publitas.com/folder-deze-week/online-weekfolder-week-50/",
-   "aantal": 803,
+   "bron": "https://view.publitas.com/folder-deze-week/online-weekendfolder-week-50-k8zdrbj3k6lg/",
+   "aantal": 861,
    "items": [
+    {
+     "k": "pasta",
+     "titel": "Primoro Pasta",
+     "actie": "in de weekfolder",
+     "prijs": null,
+     "perKg": null,
+     "eenheid": ""
+    },
+    {
+     "k": "mango",
+     "titel": "Keuze uit: • Mango • Fruitpunch XL-schaal 500 gram",
+     "actie": "in de weekfolder",
+     "prijs": null,
+     "perKg": null,
+     "eenheid": ""
+    },
     {
      "k": "prei",
      "titel": "Hollandse Prei",
@@ -327,6 +344,22 @@
      "eenheid": ""
     },
     {
+     "k": "champignons",
+     "titel": "VOMAR Gesneden Witte Champignons Schaal 250 gram",
+     "actie": "in de weekfolder",
+     "prijs": null,
+     "perKg": null,
+     "eenheid": ""
+    },
+    {
+     "k": "paprika",
+     "titel": "Bio+ Paprika Per stuk",
+     "actie": "in de weekfolder",
+     "prijs": null,
+     "perKg": null,
+     "eenheid": ""
+    },
+    {
      "k": "stoofvlees",
      "titel": "Ierse Sukadelappen",
      "actie": "in de weekfolder",
@@ -369,22 +402,6 @@
     {
      "k": "feta",
      "titel": "Kip Sweet Chili of Spinazie Feta. Dagelijks vers gebakken in de winkel",
-     "actie": "in de weekfolder",
-     "prijs": null,
-     "perKg": null,
-     "eenheid": ""
-    },
-    {
-     "k": "pasta",
-     "titel": "Primoro Pasta",
-     "actie": "in de weekfolder",
-     "prijs": null,
-     "perKg": null,
-     "eenheid": ""
-    },
-    {
-     "k": "mango",
-     "titel": "Keuze uit: • Mango • Fruitpunch XL-schaal 500 gram",
      "actie": "in de weekfolder",
      "prijs": null,
      "perKg": null,
