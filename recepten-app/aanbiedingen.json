@@ -1,110 +1,93 @@
 {
- "bijgewerkt": "2026-12-10T19:43:47Z",
+ "bijgewerkt": "2026-12-14T20:51:15Z",
  "winkels": {
   "Jumbo": {
-   "status": "vorige",
+   "status": "ok",
    "geldig": "wo 4 nov t/m di 5 jan",
    "bron": "https://www.jumbo.com/aanbiedingen/nu",
-   "aantal": 48,
+   "aantal": 60,
    "items": [
     {
-     "k": "kaas",
-     "titel": "Alle Wapenaer 48+ kaas stukken",
+     "k": "pasta",
+     "titel": "Alle verse pasta's",
      "actie": "1+1 gratis",
      "prijs": null,
      "perKg": null,
      "eenheid": ""
     },
     {
-     "k": "gehakt",
-     "titel": "Gehakt",
-     "actie": "1+1 gratis",
-     "prijs": null,
-     "perKg": null,
-     "eenheid": ""
-    },
-    {
-     "k": "peer",
-     "titel": "Conference peren",
+     "k": "appel",
+     "titel": "Tessa appels",
      "actie": "voor 2,49",
      "prijs": 2.49,
      "perKg": null,
      "eenheid": ""
     },
     {
-     "k": "appel",
-     "titel": "Elstar appels",
+     "k": "zoete-aardappel",
+     "titel": "Zoete aardappelen",
+     "actie": "voor 2,69",
+     "prijs": 2.69,
+     "perKg": null,
+     "eenheid": ""
+    },
+    {
+     "k": "wortel",
+     "titel": "Bospeen",
      "actie": "voor 1,99",
      "prijs": 1.99,
      "perKg": null,
      "eenheid": ""
     },
     {
-     "k": "sperziebonen",
-     "titel": "Sperziebonen",
-     "actie": "voor 2,19",
-     "prijs": 2.19,
-     "perKg": null,
-     "eenheid": ""
-    },
-    {
-     "k": "avocado",
-     "titel": "Avocado",
-     "actie": "25% korting",
-     "prijs": null,
+     "k": "tomaat",
+     "titel": "Mini roma trostomaten",
+     "actie": "voor 1,49",
+     "prijs": 1.49,
      "perKg": null,
      "eenheid": ""
     },
     {
      "k": "mango",
      "titel": "Mango",
-     "actie": "Alleen online",
+     "actie": "2 voor 4,99",
+     "prijs": 2.5,
+     "perKg": null,
+     "eenheid": ""
+    },
+    {
+     "k": "mango",
+     "titel": "Mango eetrijp",
+     "actie": "voor 2,79",
+     "prijs": 2.79,
+     "perKg": null,
+     "eenheid": ""
+    },
+    {
+     "k": "avocado",
+     "titel": "Avocado",
+     "actie": "Alleen in de winkel",
      "prijs": null,
      "perKg": null,
      "eenheid": ""
     },
     {
-     "k": "broccoli",
-     "titel": "Broccoli",
-     "actie": "voor 2,49",
-     "prijs": 2.49,
+     "k": "pasta",
+     "titel": "Verspakket Griekse gehaktschotel, lasagne, lemon chicken of fusilli salsa rossa",
+     "actie": "2 voor 6,00",
+     "prijs": 3.0,
      "perKg": null,
      "eenheid": ""
     },
     {
-     "k": "tomaat",
-     "titel": "Biologische trostomaten",
-     "actie": "1+1 gratis",
-     "prijs": null,
-     "perKg": null,
-     "eenheid": ""
-    },
-    {
-     "k": "pompoen",
-     "titel": "Pompoen, zoete aardappelen, spruitjes of seizoensgroenten herfst",
-     "actie": "voor 1,89",
-     "prijs": 1.89,
-     "perKg": null,
-     "eenheid": ""
-    },
-    {
-     "k": "zoete-aardappel",
-     "titel": "Pompoen, zoete aardappelen, spruitjes of seizoensgroenten herfst",
-     "actie": "voor 1,89",
-     "prijs": 1.89,
-     "perKg": null,
-     "eenheid": ""
-    },
-    {
-     "k": "champignons",
-     "titel": "Shiitake 125 gram of kastanje champignons 400 gram",
-     "actie": "Verse maaltijden en gemak",
-     "prijs": null,
+     "k": "brood",
+     "titel": "Alle Jumbo flatbreads, Turkse broden of pita's",
+     "actie": "3 voor 1,99",
+     "prijs": 0.66,
      "perKg": null,
      "eenheid": ""
     }
-   ],
-   "melding": "Verversen lukte niet. Dit zijn de acties van de vorige keer."
+   ]
   },
   "Dirk": {
    "status": "ok",
@@ -115,81 +98,97 @@
   },
   "Aldi": {
    "status": "ok",
-   "geldig": "t/m zo 13 dec",
+   "geldig": "t/m di 15 dec",
    "bron": "https://www.aldi.nl/aanbiedingen.html",
-   "aantal": 166,
+   "aantal": 134,
    "items": [
     {
-     "k": "zalm",
-     "titel": "Gemarineerde zalmfilets",
-     "actie": "€ 5,79 (OP=OP)",
-     "prijs": 5.79,
-     "perKg": 23.16,
-     "eenheid": "2 stuks, 250 g"
+     "k": "zoete-aardappel",
+     "titel": "Zoete aardappelen",
+     "actie": "€ 1,39 (OP=OP)",
+     "prijs": 1.39,
+     "perKg": 1.39,
+     "eenheid": "Per kg"
     },
     {
-     "k": "prei",
-     "titel": "Prei",
-     "actie": "€ 0,99 (3 VOOR)",
-     "prijs": 0.99,
+     "k": "paprika",
+     "titel": "Gyros met paprika",
+     "actie": "€ 4,99 (OP=OP)",
+     "prijs": 4.99,
+     "perKg": 6.65,
+     "eenheid": "750 g"
+    },
+    {
+     "k": "courgette",
+     "titel": "Courgette",
+     "actie": "€ 0,72",
+     "prijs": 0.72,
      "perKg": null,
      "eenheid": "Per stuk"
     },
     {
-     "k": "peer",
-     "titel": "Doyenne du comice peren",
-     "actie": "€ 1,59",
-     "prijs": 1.59,
-     "perKg": 1.59,
-     "eenheid": "1 kg"
-    },
-    {
-     "k": "aardappel",
-     "titel": "Extra grote kruimige aardappelen",
-     "actie": "€ 2,49 (-37%)",
-     "prijs": 2.49,
-     "perKg": 0.83,
-     "eenheid": "3 kg"
-    },
-    {
-     "k": "avocado",
-     "titel": "Eetrijpe avocado's",
-     "actie": "€ 1,99 (-20%)",
-     "prijs": 1.99,
+     "k": "mango",
+     "titel": "Eetrijpe mango",
+     "actie": "€ 1,39 (-22%)",
+     "prijs": 1.39,
      "perKg": null,
-     "eenheid": "2 stuks"
+     "eenheid": "Per stuk"
     },
     {
-     "k": "appel",
-     "titel": "Elstar appels",
-     "actie": "€ 1,79",
-     "prijs": 1.79,
-     "perKg": 1.19,
-     "eenheid": "1.5 kg"
-    },
-    {
-     "k": "komkommer",
-     "titel": "Mini-komkommers",
-     "actie": "€ 1,49 (OP=OP)",
-     "prijs": 1.49,
-     "perKg": 2.98,
+     "k": "stoofvlees",
+     "titel": "Sukadelappen",
+     "actie": "€ 7,19 (-76 cent)",
+     "prijs": 7.19,
+     "perKg": 14.38,
      "eenheid": "500 g"
     },
     {
-     "k": "gehakt",
-     "titel": "Extra mager rundergehakt",
-     "actie": "€ 9,99 (OP=OP)",
-     "prijs": 9.99,
-     "perKg": 13.32,
-     "eenheid": "750 g"
+     "k": "paprika",
+     "titel": "Rode paprika's",
+     "actie": "€ 1,79 (OP=OP)",
+     "prijs": 1.79,
+     "perKg": 3.58,
+     "eenheid": "500 g"
+    },
+    {
+     "k": "appel",
+     "titel": "Kinderchampagne appel-perzik",
+     "actie": "€ 2,49",
+     "prijs": 2.49,
+     "perKg": null,
+     "eenheid": "750 ml"
+    },
+    {
+     "k": "ui",
+     "titel": "Gebraden gehakt saté of kaas-ui",
+     "actie": "€ 1,59 (OP=OP)",
+     "prijs": 1.59,
+     "perKg": 10.6,
+     "eenheid": "150 g"
+    },
+    {
+     "k": "kaas",
+     "titel": "Gebraden gehakt saté of kaas-ui",
+     "actie": "€ 1,59 (OP=OP)",
+     "prijs": 1.59,
+     "perKg": 10.6,
+     "eenheid": "150 g"
+    },
+    {
+     "k": "blauwe-bessen",
+     "titel": "Abrikozen, kruis- of bosbessen",
+     "actie": "€ 2,29 (OP=OP)",
+     "prijs": 2.29,
+     "perKg": null,
+     "eenheid": "720-850 ml"
     }
    ]
   },
   "DekaMarkt": {
    "status": "ok",
-   "geldig": "t/m ma 14 dec",
+   "geldig": "t/m di 15 dec",
    "bron": "https://www.dekamarkt.nl/aanbiedingen",
-   "aantal": 126,
+   "aantal": 114,
    "items": [
     {
      "k": "appel",
@@ -267,77 +266,53 @@
   },
   "Vomar": {
    "status": "ok",
-   "geldig": "week 50",
-   "bron": "https://view.publitas.com/folder-deze-week/online-weekendfolder-week-50-k8zdrbj3k6lg/",
-   "aantal": 861,
+   "geldig": "week 51",
+   "bron": "https://view.publitas.com/folder-deze-week/online-weekfolder-week-51/",
+   "aantal": 818,
    "items": [
     {
-     "k": "pasta",
-     "titel": "Primoro Pasta",
+     "k": "kaas",
+     "titel": "Noordwoudse Kaas Stukken 35+ of 48+ Per 500 gram van 7.89 tot 11.89",
      "actie": "in de weekfolder",
      "prijs": null,
      "perKg": null,
      "eenheid": ""
     },
     {
-     "k": "mango",
-     "titel": "Keuze uit: • Mango • Fruitpunch XL-schaal 500 gram",
+     "k": "gehakt",
+     "titel": "Mager Rundergehakt",
      "actie": "in de weekfolder",
      "prijs": null,
      "perKg": null,
      "eenheid": ""
     },
     {
-     "k": "prei",
-     "titel": "Hollandse Prei",
+     "k": "sperziebonen",
+     "titel": "Gesneden Snijbonen of Sperziebonen Zak 400 gram",
      "actie": "in de weekfolder",
      "prijs": null,
      "perKg": null,
      "eenheid": ""
     },
     {
-     "k": "rijst",
-     "titel": "Lassie Tover- of Zilvervliesrijst XL pak 1 kilo",
+     "k": "aardbeien",
+     "titel": "Hero Jam Zero Aardbeien of Perzik Passievrucht. Pot 300 gram",
      "actie": "in de weekfolder",
      "prijs": null,
      "perKg": null,
      "eenheid": ""
     },
     {
-     "k": "pasta",
-     "titel": "1+1 GRATIS 3.36 Knorr Cup a Soup of Good Noodles of -Pasta",
+     "k": "eieren",
+     "titel": "Scharreleieren Maat S/M",
      "actie": "in de weekfolder",
      "prijs": null,
      "perKg": null,
      "eenheid": ""
     },
     {
-     "k": "tomaat",
-     "titel": "Prijsvoorbeeld: Chinese Tomaat",
-     "actie": "in de weekfolder",
-     "prijs": null,
-     "perKg": null,
-     "eenheid": ""
-    },
-    {
-     "k": "linzen",
-     "titel": "Prijsvoorbeeld: Linzen",
-     "actie": "in de weekfolder",
-     "prijs": null,
-     "perKg": null,
-     "eenheid": ""
-    },
-    {
-     "k": "broccoli",
-     "titel": "Broccoli",
-     "actie": "in de weekfolder",
-     "prijs": null,
-     "perKg": null,
-     "eenheid": ""
-    },
-    {
-     "k": "zalm",
-     "titel": "Keuze uit: • Tonijn • Zalm • Kip Bak 280 gram",
+     "k": "banaan",
+     "titel": "Bananen",
      "actie": "in de weekfolder",
      "prijs": null,
      "perKg": null,
@@ -360,48 +335,32 @@
      "eenheid": ""
     },
     {
-     "k": "stoofvlees",
-     "titel": "Ierse Sukadelappen",
-     "actie": "in de weekfolder",
-     "prijs": null,
-     "perKg": null,
-     "eenheid": ""
-    },
-    {
-     "k": "gehakt",
-     "titel": "Gemengd Gehakt",
-     "actie": "in de weekfolder",
-     "prijs": null,
-     "perKg": null,
-     "eenheid": ""
-    },
-    {
-     "k": "zalm",
-     "titel": "Zalmfilet met Huid Pak 2 stuks. Circa 250 gram",
-     "actie": "in de weekfolder",
-     "prijs": null,
-     "perKg": null,
-     "eenheid": ""
-    },
-    {
-     "k": "kaas",
-     "titel": "Fijn of met kaas. Per 270 gram",
-     "actie": "in de weekfolder",
-     "prijs": null,
-     "perKg": null,
-     "eenheid": ""
-    },
-    {
      "k": "spinazie",
-     "titel": "Kip Sweet Chili of Spinazie Feta. Dagelijks vers gebakken in de winkel",
+     "titel": "Gewassen Spinazie",
      "actie": "in de weekfolder",
      "prijs": null,
      "perKg": null,
      "eenheid": ""
     },
     {
-     "k": "feta",
-     "titel": "Kip Sweet Chili of Spinazie Feta. Dagelijks vers gebakken in de winkel",
+     "k": "mango",
+     "titel": "Extra Grote Eetrijpe Mango",
+     "actie": "in de weekfolder",
+     "prijs": null,
+     "perKg": null,
+     "eenheid": ""
+    },
+    {
+     "k": "pasta",
+     "titel": "Honig Mixen of Pasta",
+     "actie": "in de weekfolder",
+     "prijs": null,
+     "perKg": null,
+     "eenheid": ""
+    },
+    {
+     "k": "mango",
+     "titel": "1.99 PER STUK Mango Houten Serveerplank Afmetingen: 50x20 cm",
      "actie": "in de weekfolder",
      "prijs": null,
      "perKg": null,
@@ -411,25 +370,57 @@
   },
   "Lidl": {
    "status": "ok",
-   "geldig": "t/m zo 13 dec",
+   "geldig": "t/m zo 20 dec",
    "bron": "https://www.lidl.nl/c/aanbiedingen/a10008785",
-   "aantal": 33,
+   "aantal": 48,
    "items": [
     {
-     "k": "wortel",
-     "titel": "Wortels",
-     "actie": "€ 1,29",
-     "prijs": 1.29,
-     "perKg": 1.29,
-     "eenheid": "1 kg"
+     "k": "zalm",
+     "titel": "- Verse zalmfilet op huid",
+     "actie": "€ 7,49",
+     "prijs": 7.49,
+     "perKg": null,
+     "eenheid": ""
+    },
+    {
+     "k": "mango",
+     "titel": "DubbelFrisss Boost ananas-mango",
+     "actie": "€ 0,99",
+     "prijs": 0.99,
+     "perKg": null,
+     "eenheid": "1,5 l"
+    },
+    {
+     "k": "appel",
+     "titel": "Hero jam pruim/appel/kaneel",
+     "actie": "€ 1,79",
+     "prijs": 1.79,
+     "perKg": 5.97,
+     "eenheid": "300 g"
     },
     {
      "k": "gehakt",
-     "titel": "Gemengd gehakt",
-     "actie": "€ 5,99",
-     "prijs": 5.99,
+     "titel": "- Rundergehakt",
+     "actie": "€ 10,49",
+     "prijs": 10.49,
      "perKg": null,
      "eenheid": ""
+    },
+    {
+     "k": "pindakaas",
+     "titel": "CALVÉ Pindakaas",
+     "actie": "€ 1,99",
+     "prijs": 1.99,
+     "perKg": 5.69,
+     "eenheid": "350 g"
+    },
+    {
+     "k": "witvis",
+     "titel": "- Kabeljauwfilet",
+     "actie": "€ 7,49",
+     "prijs": 7.49,
+     "perKg": 29.96,
+     "eenheid": "250 g"
     }
    ]
   },
