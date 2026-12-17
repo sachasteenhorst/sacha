@@ -1,11 +1,11 @@
 {
- "bijgewerkt": "2026-12-14T20:51:15Z",
+ "bijgewerkt": "2026-12-17T10:58:51Z",
  "winkels": {
   "Jumbo": {
    "status": "ok",
    "geldig": "wo 4 nov t/m di 5 jan",
    "bron": "https://www.jumbo.com/aanbiedingen/nu",
-   "aantal": 60,
+   "aantal": 56,
    "items": [
     {
      "k": "pasta",
@@ -66,8 +66,8 @@
     {
      "k": "avocado",
      "titel": "Avocado",
-     "actie": "Alleen in de winkel",
-     "prijs": null,
+     "actie": "2 voor 4,49",
+     "prijs": 2.25,
      "perKg": null,
      "eenheid": ""
     },
@@ -98,7 +98,7 @@
   },
   "Aldi": {
    "status": "ok",
-   "geldig": "t/m di 15 dec",
+   "geldig": "t/m zo 20 dec",
    "bron": "https://www.aldi.nl/aanbiedingen.html",
    "aantal": 134,
    "items": [
@@ -186,79 +186,79 @@
   },
   "DekaMarkt": {
    "status": "ok",
-   "geldig": "t/m di 15 dec",
+   "geldig": "t/m di 22 dec",
    "bron": "https://www.dekamarkt.nl/aanbiedingen",
-   "aantal": 114,
+   "aantal": 103,
    "items": [
     {
      "k": "appel",
-     "titel": "Biologische Elstar Appelen of Confrence Peren",
-     "actie": "€ 2,49 (was € 2,79)",
-     "prijs": 2.49,
+     "titel": "Appels",
+     "actie": "€ 2,09 (was € 2,59)",
+     "prijs": 2.09,
      "perKg": null,
-     "eenheid": ""
-    },
-    {
-     "k": "peer",
-     "titel": "Biologische Elstar Appelen of Confrence Peren",
-     "actie": "€ 2,49 (was € 2,79)",
-     "prijs": 2.49,
-     "perKg": null,
-     "eenheid": ""
+     "eenheid": "bijv. 1 zak à 1.5 kilo elstar"
     },
     {
      "k": "aardappel",
-     "titel": "Hollandse Aardappelen",
-     "actie": "€ 2,69 (was € 3,89)",
-     "prijs": 2.69,
+     "titel": "Biologische Aardappelen",
+     "actie": "€ 1,49 (was € 2,19)",
+     "prijs": 1.49,
      "perKg": null,
      "eenheid": ""
     },
     {
-     "k": "kipfilet",
-     "titel": "Scharrel Kipfilet",
-     "actie": "€ 4,99 (was € 5,36)",
+     "k": "blauwe-bessen",
+     "titel": "Blauwe Bessen",
+     "actie": "€ 3,99 (was € 4,89)",
+     "prijs": 3.99,
+     "perKg": null,
+     "eenheid": ""
+    },
+    {
+     "k": "prei",
+     "titel": "Prei",
+     "actie": "€ 0,49 (was € 0,59)",
+     "prijs": 0.49,
+     "perKg": null,
+     "eenheid": ""
+    },
+    {
+     "k": "stoofvlees",
+     "titel": "Riblappen",
+     "actie": "€ 7,99 (was € 9,50)",
+     "prijs": 7.99,
+     "perKg": null,
+     "eenheid": ""
+    },
+    {
+     "k": "gehakt",
+     "titel": "Rundergehakt",
+     "actie": "€ 4,99 (was € 5,33)",
      "prijs": 4.99,
      "perKg": null,
      "eenheid": ""
     },
     {
-     "k": "kipfilet",
-     "titel": "Kipfilet",
-     "actie": "€ 1,99 (was € 2,05)",
+     "k": "kaas",
+     "titel": "Noord-hollandse 48+ Gesneden Kaas",
+     "actie": "€ 2,49 (was € 3,59)",
+     "prijs": 2.49,
+     "perKg": null,
+     "eenheid": ""
+    },
+    {
+     "k": "kaas",
+     "titel": "Uniekaas  48+ Kaas",
+     "actie": "€ 4,49 (was € 5,49)",
+     "prijs": 4.49,
+     "perKg": null,
+     "eenheid": ""
+    },
+    {
+     "k": "rijst",
+     "titel": "Lassie Rijst",
+     "actie": "€ 1,99 (was € 2,30)",
      "prijs": 1.99,
-     "perKg": null,
-     "eenheid": ""
-    },
-    {
-     "k": "pasta",
-     "titel": "Daily Chef Verse Pasta",
-     "actie": "€ 2,45",
-     "prijs": 2.45,
-     "perKg": null,
-     "eenheid": "bijv. 2 pakken à 250 gram tortellini ric"
-    },
-    {
-     "k": "brood",
-     "titel": "Hollander of Tarpan Brood",
-     "actie": "€ 1,79 (was € 2,29)",
-     "prijs": 1.79,
-     "perKg": null,
-     "eenheid": ""
-    },
-    {
-     "k": "kaas",
-     "titel": "Beemster Gesneden 48+ Kaas",
-     "actie": "€ 2,79 (was € 5,58)",
-     "prijs": 2.79,
-     "perKg": null,
-     "eenheid": "bijv. 2 pakken à 150 gram jong"
-    },
-    {
-     "k": "kaas",
-     "titel": "Noord-hollandse 48+ Kaas",
-     "actie": "€ 4,99 (was € 7,79)",
-     "prijs": 4.99,
      "perKg": null,
      "eenheid": ""
     }
@@ -267,17 +267,9 @@
   "Vomar": {
    "status": "ok",
    "geldig": "week 51",
-   "bron": "https://view.publitas.com/folder-deze-week/online-weekfolder-week-51/",
-   "aantal": 818,
+   "bron": "https://view.publitas.com/folder-deze-week/online-weekendfolder-week-51-387qzylkqa8w/",
+   "aantal": 808,
    "items": [
-    {
-     "k": "kaas",
-     "titel": "Noordwoudse Kaas Stukken 35+ of 48+ Per 500 gram van 7.89 tot 11.89",
-     "actie": "in de weekfolder",
-     "prijs": null,
-     "perKg": null,
-     "eenheid": ""
-    },
     {
      "k": "gehakt",
      "titel": "Mager Rundergehakt",
@@ -370,13 +362,13 @@
   },
   "Lidl": {
    "status": "ok",
-   "geldig": "t/m zo 20 dec",
+   "geldig": "t/m zo 27 dec",
    "bron": "https://www.lidl.nl/c/aanbiedingen/a10008785",
    "aantal": 48,
    "items": [
     {
      "k": "zalm",
-     "titel": "- Verse zalmfilet op huid",
+     "titel": "Verse zalmfilet op huid",
      "actie": "€ 7,49",
      "prijs": 7.49,
      "perKg": null,
@@ -400,7 +392,7 @@
     },
     {
      "k": "gehakt",
-     "titel": "- Rundergehakt",
+     "titel": "Rundergehakt",
      "actie": "€ 10,49",
      "prijs": 10.49,
      "perKg": null,
@@ -416,7 +408,7 @@
     },
     {
      "k": "witvis",
-     "titel": "- Kabeljauwfilet",
+     "titel": "Kabeljauwfilet",
      "actie": "€ 7,49",
      "prijs": 7.49,
      "perKg": 29.96,
